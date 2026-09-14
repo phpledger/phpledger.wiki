@@ -1,3 +1,5 @@
+<p><img src="https://raw.githubusercontent.com/rmak78/phpledger/master/docs/repository/assets/phpledger-logo.webp" alt="PHP Ledger" width="320"></p>
+
 # PHP Ledger
 
 **Everyday transactions. Clear reports. Books you can trace.**
