@@ -1,8 +1,10 @@
 # Start with the preview
 
-**The hosted preview is live.** Start at [the PHP Ledger website](https://phpledger.com/) or [open the demonstration](https://phpledger.com/demo/). The updated website and demo were published on 14 September 2026.
+**The hosted preview is live.** Start at [the PHP Ledger website](https://phpledger.com/) or [open the demonstration](https://phpledger.com/demo/). The click-to-add POS update reached the hosted demo on 15 September 2026 (Pakistan time).
 
-**[Download the 0.1.0-preview foundation package](https://github.com/rmak78/phpledger/releases/tag/v0.1.0-preview).** Choose `phpledger-0.1.0-preview.zip` and its SHA-256 file from the release assets; the automatic source archives do not include installed dependencies. Read `INSTALL.md` inside the ZIP. The package requires PHP 8.5.x, MySQL 8.4, HTTPS and terminal access. Evaluate it with synthetic data; it is not a stable or country-certified release. Modern source is in `www/phpledger`, with historical code in `legacy/`. Developers can use the [development guide](https://github.com/rmak78/phpledger/blob/master/docs/DEVELOPMENT.md).
+**[Download the 0.1.1-preview foundation package](https://github.com/rmak78/phpledger/releases/tag/v0.1.1-preview).** Choose `phpledger-0.1.1-preview.zip` and its SHA-256 file from the release assets; the automatic source archives do not include installed dependencies. Read `INSTALL.md` inside the ZIP. The package requires PHP 8.5.x, MySQL 8.4, HTTPS and terminal access. Evaluate it with synthetic data; it is not a stable or country-certified release. Modern source is in `www/phpledger`, with historical code in `legacy/`. Developers can use the [development guide](https://github.com/rmak78/phpledger/blob/master/docs/DEVELOPMENT.md).
+
+**Included in 0.1.1-preview:** click-to-add products, cart controls, separate sale review/cash confirmation and safe recovery of an uncertain checkout. Both the package download and hosted demo have been verified.
 
 The new project-owned code and documentation are [MIT licensed](https://github.com/rmak78/phpledger/blob/master/LICENSE). Read [licence scope](https://github.com/rmak78/phpledger/blob/master/LICENSE-SCOPE.md) for the separate historical, dependency and asset terms.
 
@@ -31,6 +33,6 @@ Hosting support will be documented against tested configurations. Never serve th
 
 An administrator prepares the server and creates the initial administrator account. An owner or accountant then creates a business, reviews its accounts and resolves any opening-position requirements. Importing past records is a separate guided accounting process, not a shortcut around opening reconciliation.
 
-The [[first package plan|First-Package]] includes a versioned archive, verified installation instructions, an upgrade path and recovery checks. A tested quickstart will be linked here when that package exists; no release tag or download is available yet for the new foundation.
+The [[package plan and remaining gates|First-Package]] covers installation, upgrades, recovery, accounting review and usability. The published foundation archive linked above contains its tested `INSTALL.md` quickstart and `UPGRADE.md`; follow those documents for that exact package. The preview does not yet satisfy the supported-pilot gates.
 
 [[Current status|Home]] · [[Countries and currencies|Countries-and-Currencies]] · [[Support enquiries|Contributing-and-Support]]
