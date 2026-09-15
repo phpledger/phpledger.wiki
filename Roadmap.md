@@ -36,7 +36,7 @@ Financial-reporting work proceeds **Pakistan → UK → UAE**, with explicit ent
 - **Shop and restaurant POS:** shared checkout, shop entry or table/order/kitchen operations, returns and settlement controls.
 - **Distribution and specialists:** route/van stock and collections; pharmacy batch/expiry; jewelry pricing; membership dues; workshop jobs/parts/labour.
 
-A supported module lifecycle and API/MCP access are planned, not current interfaces. The sample POS remains part of the application until its module boundary is implemented. Optional software does not make legal obligations optional.
+The bundled core/POS lifecycle is implemented. API/MCP access remains the next implementation milestone. Optional software does not make legal obligations optional.
 
 ## Later investigations
 
@@ -49,3 +49,9 @@ Offline synchronization, durable background events and native wrappers follow de
 Each release is scoped separately. Roadmap entries are not delivery dates, funding commitments or regulatory support claims.
 
 [[Module roadmap|Module-Roadmap]] · [[First package|First-Package]] · [[Contributing and support|Contributing-and-Support]]
+
+## Staged releases
+
+A, 0.1.5-preview, delivers contributor POS accessibility and website information/SEO. B, 0.2.0-preview, targets read API/MCP, OAuth and scoped connections, and server-side tables. C, 0.2.1-preview, targets four reconciled companies with 2024?2025 histories and an open 2026 practice period.
+
+Native compatibility must be tested separately in Codex, Claude, ChatGPT, n8n, OpenClaw, Nous Research Hermes Agent, Open WebUI and the actual llm.bixisoft.com interface. Protocol support or an OpenAPI fallback does not close a client gate. Subdomain migration stays deferred. API/MCP reads precede controlled commands, the installer and optional AR/AP.
