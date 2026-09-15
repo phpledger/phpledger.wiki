@@ -21,3 +21,6 @@
 
 - [[PHP and hosting|PHP-Hosting]]
 - [[Licensing and contributions|Licensing]]
+
+- [[Reporting walkthroughs|Reporting-Guides]]
+- [[Read integrations|Integrations]]

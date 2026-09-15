@@ -1,6 +1,6 @@
 # The foundation preview package
 
-The [0.1.6-preview package](https://github.com/rmak78/phpledger/releases/tag/v0.1.6-preview) develops the accounting core. It is an installable evaluation checkpoint with synthetic data; supported-pilot acceptance remains open.
+The [0.2.1-preview package](https://github.com/rmak78/phpledger/releases/tag/v0.2.1-preview) develops the accounting core. It is an installable evaluation checkpoint with synthetic data; supported-pilot acceptance remains open.
 
 Modern source is under `www/phpledger`, with historical code retained only in Git history. New project-owned code and documentation use [AGPL-3.0-or-later](https://github.com/rmak78/phpledger/blob/master/LICENSE); [dependency, asset and historical terms](https://github.com/rmak78/phpledger/blob/master/LICENSE-SCOPE.md) remain separate.
 
@@ -35,8 +35,14 @@ The sample POS remains useful for testing the shared ledger. Production checkout
 
 ## Later capabilities
 
-The bundled core/POS lifecycle is implemented. The next [[module roadmap|Module-Roadmap]] milestone is API/MCP reads, followed by AR, AP, distribution/updater tooling, regional connectors, inventory, shop POS, e-commerce and then controlled commands. Customer/vendor subledgers and reviewed statement packages remain unfinished. SEO discovery and campaign preparation run in parallel at high priority. Applicable tax rules must be reviewed before affected production transactions. The catalog's research status does not satisfy that gate.
+The bundled core/POS lifecycle is implemented. The next [[module roadmap|Module-Roadmap]] milestones after this read API/MCP preview are AR, AP, distribution/updater tooling, regional connectors, inventory, shop POS, e-commerce and then controlled commands. Customer/vendor subledgers and reviewed statement packages remain unfinished. SEO discovery and campaign preparation run in parallel at high priority. Applicable tax rules must be reviewed before affected production transactions. The catalog's research status does not satisfy that gate.
 
 Broad country compliance, alternative books, offline operation and AI document scanning remain future work. There is no promised release date for these capabilities.
 
 [[Current status|Home]] · [[Accounting and reports|Accounting-and-Reports]] · [[Full roadmap|Roadmap]]
+
+## Connected reporting and richer samples
+
+This combined preview retains company/book permissions, chart management, receipt/expense/general-journal drafts, balanced posting, linked reversals, opening cutover with a reconciled unpaid-document register, period controls, bank CSV reconciliation, reports, running account balances and CSV exports.
+
+Scoped API/MCP reads and existing-user OAuth/Connections join four fictional businesses: service agency, retail shop, seasonal business and distributor. Each includes 74 sources, 2024–2025 history, an open 2026 practice period and three editable drafts. Follow [[Reporting walkthroughs|Reporting-Guides]] and [[Read integrations|Integrations]].

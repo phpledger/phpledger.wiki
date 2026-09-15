@@ -2,7 +2,7 @@
 
 Start at [the PHP Ledger website](https://phpledger.com/) or [open the demonstration](https://phpledger.com/demo/).
 
-**[Download the 0.1.6-preview package](https://github.com/rmak78/phpledger/releases/tag/v0.1.6-preview).** Choose `phpledger-0.1.6-preview.zip` and its SHA-256 file from the release assets; automatic source archives do not include installed dependencies. Follow the package's `INSTALL.md`, or `UPGRADE.md` when upgrading an existing installation. Use synthetic data for evaluation.
+**[Download the 0.2.1-preview package](https://github.com/rmak78/phpledger/releases/tag/v0.2.1-preview).** Choose `phpledger-0.2.1-preview.zip` and its SHA-256 file from the release assets; automatic source archives do not include installed dependencies. Follow the package's `INSTALL.md`, or `UPGRADE.md` when upgrading an existing installation. Use synthetic data for evaluation.
 
 This release adds universal account statements, chart management and saved general-journal draft/review/post/reverse workflows. It retains receipts, expenses, owner reports and the sample cash POS. It is a development preview, with the remaining gates described in [[First package|First-Package]].
 
@@ -25,7 +25,7 @@ Accounts are read-only in the public demo; account creation and changes are rese
 | Requirement | Preview environment |
 |---|---|
 | PHP | PHP 8.2+ (8.3 recommended) |
-| PHP extensions | BCMath, PDO, PDO MySQL and mbstring |
+| PHP extensions | BCMath, PDO, PDO MySQL, mbstring, cURL, OpenSSL, fileinfo and sessions |
 | Database | MySQL 8.4 LTS with InnoDB |
 | Dependencies | Composer with a pinned lockfile; production dependencies included in the package |
 | Development environment | Docker Compose |
@@ -41,3 +41,9 @@ An administrator prepares the server and initial administrator account. An owner
 Reviewed opening trial-balance/CSV cutover, period administration, bank CSV reconciliation and core CSV exports are included. Company owners can review and enable the optional POS showcase in Modules; ordinary companies default off and explicit new samples enable it. Existing-business setup must not be treated as complete merely because a name and currency were entered. AR/AP, tax, inventory and production POS are planned optional modules; the eight-country tax research catalog does not activate tax rules.
 
 [[Package scope and remaining gates|First-Package]] · [[Module roadmap|Module-Roadmap]] · [[Support enquiries|Contributing-and-Support]]
+
+## Connected reporting and richer samples
+
+This combined preview retains company/book permissions, chart management, receipt/expense/general-journal drafts, balanced posting, linked reversals, opening cutover with a reconciled unpaid-document register, period controls, bank CSV reconciliation, reports, running account balances and CSV exports.
+
+Scoped API/MCP reads and existing-user OAuth/Connections join four fictional businesses: service agency, retail shop, seasonal business and distributor. Each includes 74 sources, 2024–2025 history, an open 2026 practice period and three editable drafts. Follow [[Reporting walkthroughs|Reporting-Guides]] and [[Read integrations|Integrations]].

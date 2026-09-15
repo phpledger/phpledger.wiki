@@ -1,12 +1,12 @@
 # Core accounting and optional modules
 
-The 0.1.6-preview maintenance package preserves the published accounting core and eleven migrations. API/MCP read access remains a separate [development candidate](https://github.com/rmak78/phpledger/blob/codex/integration-delivery/docs/INTEGRATIONS.md); actual named-client acceptance is still open.
+The 0.2.1-preview package combines the existing accounting core with read API/MCP, OAuth/Connections, server-side tables and four multi-year synthetic businesses. It includes thirteen migrations. Only individually tested clients enter the verified compatibility matrix; other clients remain pending.
 
 The core is country-neutral and useful with optional modules disabled. Regional connectors, product workflows and client interfaces reuse the same identities, company/book permissions, fixed-precision money and posting service.
 
 ## Delivery order
 
-1. Complete scoped API/MCP reads and the real-client compatibility gates.
+1. Extend the scoped read API/MCP client matrix from the versions actually verified in 0.2.1.
 2. AR, then AP, with reconciled customer/vendor open items and cutover adoption.
 3. Distribution packaging and updater: Softaculous, Installatron, Docker Hub, Packagist and the planned browser installer.
 4. Regional tax/e-invoicing connector framework. Pakistan FBR is one planned connector alongside ZATCA, UAE Peppol PINT and Oman. Define contracts before AR/AP schemas; enable applicable reviewed rules before affected production use.
