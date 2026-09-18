@@ -1,18 +1,26 @@
-## Current preview: 0.6.0-preview
+## Current package: 1.0.0
 
-[Download 0.6.0-preview](https://github.com/rmak78/phpledger/releases/tag/v0.6.0-preview) and its [matching media kit](https://github.com/rmak78/phpledger/releases/download/v0.6.0-preview/phpledger-0.6.0-preview-media-kit.zip). The release rebuilds the PHP interface with a workspace sidebar, compact server-side lists, posting/correction previews, atomic multi-item allocation and gross-profit presentation. Compiled CSS is included; no Node is needed on the host. The PHP/MeekroDB architecture and central immutable posting model remain.
+**1.0.0**, published 18 September 2026, is the first stable release. [Download 1.0.0](https://github.com/rmak78/phpledger/releases/tag/v1.0.0) and its [matching media kit](https://github.com/rmak78/phpledger/releases/download/v1.0.0/phpledger-1.0.0-media-kit.zip). It consolidates the interface rebuild, the guided browser installer and publisher-signed automatic updates with automatic matched backup/recovery. Compiled CSS is included; no Node is needed on the host. The PHP/MeekroDB architecture and central immutable posting model remain.
 
-This remains a development preview. Full visual/accessibility acceptance, field-level validation consistency and nested source-action returns remain unfinished. Mobile refinement and dark mode are deferred. No accounting sign-off, country certification or WCAG certification is claimed. Back up and rehearse restoration before a 0.5 upgrade; migrations 029-031 are applied in order. Use the release's INSTALL.md and UPGRADE.md. Earlier version-specific sections below are historical context.
+Automated test suites, fault-injection update/recovery tests, exact-artifact install/upgrade/recovery checks and developer-operated browser checks back this release. Independent accounting review, independent security review, supervised pilots with a real month-end close, unfamiliar-operator installation observation and restricted shared-host recovery certification have **not** happened; these continue as post-release commitments. See [[Release 1.0.0|Release-1.0.0]], [INSTALL.md](https://github.com/rmak78/phpledger/blob/master/resources/release/INSTALL.md), [UPGRADE.md](https://github.com/rmak78/phpledger/blob/master/resources/release/UPGRADE.md) and [RELEASE-SIGNING.md](https://github.com/rmak78/phpledger/blob/master/docs/RELEASE-SIGNING.md).
 
-# Start with the preview
+# Start with the package
 
 Start at [the PHP Ledger website](https://phpledger.com/) or [open the demonstration](https://phpledger.com/demo/).
 
-**[Download the 0.2.1-preview package](https://github.com/rmak78/phpledger/releases/tag/v0.2.1-preview).** Choose `phpledger-0.2.1-preview.zip` and its SHA-256 file from the release assets; automatic source archives do not include installed dependencies. Follow the package's `INSTALL.md`, or `UPGRADE.md` when upgrading an existing installation. Use synthetic data for evaluation.
+**[Download the 1.0.0 package](https://github.com/rmak78/phpledger/releases/tag/v1.0.0).** Choose `phpledger-1.0.0.zip` and its SHA-256 file from the release assets; automatic source archives do not include installed dependencies. Follow the package's `INSTALL.md`, or `UPGRADE.md` when upgrading an existing installation. Compare the ZIP with its SHA-256 file before installing; 1.0.0 carries no signed update metadata because the publisher key was not yet generated (see the repository `docs/RELEASE-SIGNING.md`). Use synthetic data for evaluation.
 
-This release adds universal account statements, chart management and saved general-journal draft/review/post/reverse workflows. It retains receipts, expenses, owner reports and the sample cash POS. It is a development preview, with the remaining gates described in [[First package|First-Package]].
+This release adds universal account statements, chart management, saved general-journal draft/review/post/reverse workflows, the accounting starter (AR/AP, optional Purchasing/Inventory, core tax), browser installation and signed automatic updates. It retains receipts, expenses, owner reports and the sample cash POS. It is the first stable release, with the remaining independent-review and pilot gates described in [[First package|First-Package]].
 
 Modern source is in `www/phpledger`; historical code remains only in Git history. Developers can use the [development guide](https://github.com/rmak78/phpledger/blob/master/docs/DEVELOPMENT.md). New project-owned code and documentation are [AGPL-3.0-or-later licensed](https://github.com/rmak78/phpledger/blob/master/LICENSE); [licence scope](https://github.com/rmak78/phpledger/blob/master/LICENSE-SCOPE.md) preserves separate historical, dependency and asset terms.
+
+## Install in the browser
+
+Unpack the release ZIP on your host, point an HTTPS hostname at `www/phpledger/public`, and visit `/install`. The guided installer checks host/database prerequisites, applies the existing migration chain, creates the first account and continues into business onboarding — no terminal, Composer or Node is required. CLI installation with `preflight.php`, `migrate.php` and `create-admin.php` remains available for operators who prefer it. See `INSTALL.md` in the release package for full steps.
+
+## Keep it updated
+
+Signed automatic updates are available from the independent `/maintenance.php` operator interface: verify the publisher signature, take a matched code/configuration/key/database backup, apply the release and run migrations, with automatic restoration of the matched backup if anything fails. This requires the PHP zip extension. See `UPGRADE.md` and [[Release 1.0.0|Release-1.0.0]] for the manual backup/restore procedure and current qualification boundaries.
 
 ## Try the demonstration
 
@@ -28,15 +36,16 @@ Accounts are read-only in the public demo; account creation and changes are rese
 
 ## Planning a self-hosted installation
 
-| Requirement | Preview environment |
+| Requirement | 1.0.0 environment |
 |---|---|
 | PHP | PHP 8.2+ (8.3 recommended) |
-| PHP extensions | BCMath, PDO, PDO MySQL, mbstring, cURL, OpenSSL, fileinfo and sessions |
+| PHP extensions | BCMath, PDO, PDO MySQL, mbstring, cURL, OpenSSL, fileinfo and sessions; the zip extension is additionally required to use automatic in-browser updates |
 | Database | MySQL 8.4 LTS with InnoDB |
 | Dependencies | Composer with a pinned lockfile; production dependencies included in the package |
 | Development environment | Docker Compose |
 | Web root | Only the new application's `www/phpledger/public` directory |
-| Operations | HTTPS, terminal access, private configuration, backups and tested restoration |
+| Installation | Browser installation at `/install`; no terminal access required for setup. CLI installation/recovery remains available for operators who prefer it |
+| Operations | HTTPS, private configuration, backups and tested restoration |
 
 Never serve the repository root, and never use historical installation SQL dumps as the new application's migration path. Follow the instructions for the exact package and retain a reconciled backup before an upgrade.
 

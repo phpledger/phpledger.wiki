@@ -1,12 +1,12 @@
-## Current preview: 0.6.0-preview
+## Current package: 1.0.0
 
-[Download 0.6.0-preview](https://github.com/rmak78/phpledger/releases/tag/v0.6.0-preview) and its [matching media kit](https://github.com/rmak78/phpledger/releases/download/v0.6.0-preview/phpledger-0.6.0-preview-media-kit.zip). The release rebuilds the PHP interface with a workspace sidebar, compact server-side lists, posting/correction previews, atomic multi-item allocation and gross-profit presentation. Compiled CSS is included; no Node is needed on the host. The PHP/MeekroDB architecture and central immutable posting model remain.
+**1.0.0**, published 18 September 2026, is the first stable release. [Download 1.0.0](https://github.com/rmak78/phpledger/releases/tag/v1.0.0) and its [matching media kit](https://github.com/rmak78/phpledger/releases/download/v1.0.0/phpledger-1.0.0-media-kit.zip). It consolidates the interface rebuild, the guided browser installer and publisher-signed automatic updates with automatic matched backup/recovery. Compiled CSS is included; no Node is needed on the host. The PHP/MeekroDB architecture and central immutable posting model remain.
 
-This remains a development preview. Full visual/accessibility acceptance, field-level validation consistency and nested source-action returns remain unfinished. Mobile refinement and dark mode are deferred. No accounting sign-off, country certification or WCAG certification is claimed. Back up and rehearse restoration before a 0.5 upgrade; migrations 029-031 are applied in order. Use the release's INSTALL.md and UPGRADE.md. Earlier version-specific sections below are historical context.
+Automated test suites, fault-injection update/recovery tests, exact-artifact install/upgrade/recovery checks and developer-operated browser checks back this release. Independent accounting review, independent security review, supervised pilots with a real month-end close, unfamiliar-operator installation observation and restricted shared-host recovery certification have **not** happened; these continue as post-release commitments. See [[Release 1.0.0|Release-1.0.0]].
 
-# The foundation preview package
+# The first stable package
 
-The [0.2.1-preview package](https://github.com/rmak78/phpledger/releases/tag/v0.2.1-preview) develops the accounting core. It is an installable evaluation checkpoint with synthetic data; supported-pilot acceptance remains open.
+The [1.0.0 package](https://github.com/rmak78/phpledger/releases/tag/v1.0.0) is PHP Ledger's first stable release, consolidating the accounting core, the accounting starter, browser installation and signed automatic updates. It is an installable release for production evaluation with synthetic-then-real data; independent review and supported-pilot acceptance remain open post-release commitments, not completed gates.
 
 Modern source is under `www/phpledger`, with historical code retained only in Git history. New project-owned code and documentation use [AGPL-3.0-or-later](https://github.com/rmak78/phpledger/blob/master/LICENSE); [dependency, asset and historical terms](https://github.com/rmak78/phpledger/blob/master/LICENSE-SCOPE.md) remain separate.
 
@@ -20,6 +20,8 @@ Modern source is under `www/phpledger`, with historical code retained only in Gi
 | Existing workflows | Company setup, receipt/expense drafts, exact posting, trial balance, basic owner reports, cash scenario and sample cash POS. |
 | Public demo | Temporary visitor books; read-only accounts; general-journal draft/save/post and linked reversal within capacity limits; hourly reset. |
 | Tax research | Disabled, unreviewed candidate catalog for eight countries and seven industries, with sources and unresolved questions. |
+| Browser installation | Guarded `/install` wizard: host/database checks, the existing migration chain, first-account creation and business onboarding, without Composer, Node or a terminal. |
+| Signed automatic updates | Publisher-signed release packages applied through the independent `/maintenance.php` interface, with automatic matched code/configuration/key/database backup and automatic recovery on a failed update. |
 
 See [[Getting started|Getting-Started]] for installation and upgrade instructions. Use the release's own validation record and checksums for its exact artifact; older preview test totals are not evidence for a new package.
 
