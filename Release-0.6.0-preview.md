@@ -1,3 +1,5 @@
+*Historical release page, preserved as published. The current stable release is [[1.0.0|Release-1.0.0]], which consolidates this work with the 0.7 browser installer and 0.8 signed update/recovery work.*
+
 ## 0.6.0-preview: interface rebuild
 
 This development preview rebuilds the PHP server-rendered interface with a warm light canvas, navy actions, local Inter fonts, a workspace sidebar, company switcher, compact lists and document forms. Tailwind CSS is compiled during development and included in the download; Node is not needed on the server. The existing CSP, PHP/MeekroDB architecture and central posting service remain in place.
