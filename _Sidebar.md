@@ -24,3 +24,5 @@
 
 - [[Reporting walkthroughs|Reporting-Guides]]
 - [[Read integrations|Integrations]]
+
+- [[0.6.0-preview release|Release-0.6.0-preview]]
