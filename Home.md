@@ -1,6 +1,8 @@
-## Current package: 1.1.2
+## Current package: 1.1.3
 
-**1.1.2**, published 20 September 2026, corrects the 1.1.1 record (its package carries migration 034 and the optional Stock locations module, off by default), counts cash at the point of sale in whole minor units ([issue #88](https://github.com/phpledger/phpledger/issues/88)), and restores signed update metadata, but a defect found the same night ([issue #90](https://github.com/phpledger/phpledger/issues/90)) stops the in-app updater at its migrate step, so until 1.1.3 upgrade by replacing files and running `install/migrate.php` once. [Download 1.1.2](https://github.com/phpledger/phpledger/releases/tag/v1.1.2) and see the [[1.1.2 release notes|Release-1.1.2]]. The public demo still runs 1.1.0.
+**1.1.3**, published 20 September 2026, fixes issue [#90](https://github.com/phpledger/phpledger/issues/90): the in-app updater now completes its migrate phase without error. An installation on **1.1.1 or 1.1.2** with the key pinned installs 1.1.3 from `/maintenance.php`, both proven end to end; an installation on **1.1.0** uses the manual procedure instead ([issue #91](https://github.com/phpledger/phpledger/issues/91)).php`. [Download 1.1.3](https://github.com/phpledger/phpledger/releases/tag/v1.1.3) and see the [[1.1.3 release notes|Release-1.1.3]].
+
+**1.1.2**, published 20 September 2026, corrects the 1.1.1 record (its package carries migration 034 and the optional Stock locations module, off by default), counts cash at the point of sale in whole minor units ([issue #88](https://github.com/phpledger/phpledger/issues/88)), and restores signed update metadata. The known-issue block that previously noted issue #90 is fixed in 1.1.3. See the [[1.1.2 release notes|Release-1.1.2]].
 
 **1.1.1**, published 20 September 2026, rebuilds browser setup into six stages with green and red checks, accepts the database account XAMPP and Laragon install on your own computer including `root` with no password, creates that database itself, and warns instead of refusing over plain HTTP. It was announced as carrying no migration, but its package includes migration 034 and the optional Stock locations module; an installation upgraded from 1.1.0 by replacing files must run `php www/phpledger/install/migrate.php` once or install 1.1.2 from `/maintenance.php`. It shipped without signed update metadata. See the [[1.1.1 release notes|Release-1.1.1]].
 
@@ -12,7 +14,7 @@
 
 # PHP Ledger
 
-**PHP Ledger is open-source, self-hosted double-entry accounting software with a simple cash point of sale for small businesses, built on PHP 8.2+ (8.3 recommended) with MySQL 8.4 or MariaDB 10.4+. 1.1.2 is the current release; 1.0.0 was the first stable release.**
+**PHP Ledger is open-source, self-hosted double-entry accounting software with a simple cash point of sale for small businesses, built on PHP 8.2+ (8.3 recommended) with MySQL 8.4 or MariaDB 10.4+. 1.1.3 is the current release; 1.0.0 was the first stable release.**
 
 PHP Ledger serves small-business owners, accountants and bookkeepers who want a useful workspace on hosting they control, installable from a browser without a terminal. The direction is a complete accounting core, followed by optional business modules.
 
@@ -32,7 +34,7 @@ Modern application source is in `www/phpledger`; the historical application rema
 | Review country and industry tax research | [[Tax research|Tax-Research]] |
 | Check currencies and regional plans | [[Countries and currencies|Countries-and-Currencies]] |
 | Check the package scope and remaining gates | [[First package|First-Package]] |
-| Explore the broader future path | [[Roadmap]] |
+| Explore the broader future path | [[Full roadmap|Roadmap]] |
 | Help build or review PHP Ledger | [[Contributing and support|Contributing-and-Support]] |
 
 ## What 1.0.0 demonstrates
