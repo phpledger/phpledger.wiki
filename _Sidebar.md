@@ -8,6 +8,7 @@
 
 - [[Accounting and reports|Accounting-and-Reports]]
 - [[Stock locations|Stock-Locations]]
+- [[Users and roles|Users-and-Roles]]
 - [[POS showcase|POS-Showcase]]
 - [[Countries and currencies|Countries-and-Currencies]]
 - [[Tax research|Tax-Research]]
@@ -26,6 +27,7 @@
 - [[Reporting walkthroughs|Reporting-Guides]]
 - [[Read integrations|Integrations]]
 
+- [[1.3.0 release|Release-1.3.0]]
 - [[1.1.3 release|Release-1.1.3]]
 - [[1.1.2 release|Release-1.1.2]]
 - [[1.1.1 release|Release-1.1.1]]
