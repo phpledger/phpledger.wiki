@@ -4,7 +4,7 @@ PHP Ledger is open-source, self-hosted double-entry accounting software for smal
 
 **[Try the demo](https://phpledger.com/demo/)** · **[Download the latest release](https://github.com/phpledger/phpledger/releases/latest)** · **[[Install and get started|Getting-Started]]**
 
-This documentation is being prepared for 1.3.0. Use the [published release notes](https://github.com/phpledger/phpledger/releases) for the version available today. New release claims and the installer-demo walkthrough will be finalized against the tested package before publication.
+**1.4.0 is the latest published release.** It adds a book-level cash and bank shortfall choice, linked receipt and expense parties, and guided fictional practice. [[Read the 1.4.0 release scope|Release-1.4.0]] or check the [published release assets](https://github.com/phpledger/phpledger/releases/tag/v1.4.0) before installing.
 
 ## Choose your starting point
 
@@ -25,7 +25,7 @@ This documentation is being prepared for 1.3.0. Use the [published release notes
 
 Use fictional information. Set up a business or choose a sample, record a receipt and an expense, then inspect the account statement and trial balance. Follow each amount back to its journal. Try a correction and see how the linked reversal preserves the original history.
 
-The 1.3 demo uses the actual installer, onboarding and ordinary application in one shared disposable installation. The database fields show labelled dummy values; host settings are protected. Sign in with **demo / DemoLedger123!** if setup is already complete. All visitors share fictional records until the hourly reset removes the database contents and sessions. The landing page identifies the deployed version.
+The shared demo uses the actual installer, onboarding and ordinary application in one disposable installation. The database fields show labelled dummy values; host settings are protected. Sign in with **demo / DemoLedger123!** if setup is already complete. All visitors share fictional records until the hourly reset removes the database contents and sessions. The landing page identifies the deployed version, which may differ from the latest downloadable release during a cutover.
 
 ## Understand the boundaries
 
