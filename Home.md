@@ -4,7 +4,7 @@ PHP Ledger is open-source, self-hosted double-entry accounting software for smal
 
 **[Try the demo](https://phpledger.com/demo/)** · **[Download the latest release](https://github.com/phpledger/phpledger/releases/latest)** · **[[Install and get started|Getting-Started]]**
 
-**1.4.0 is the latest published release.** It adds a book-level cash and bank shortfall choice, linked receipt and expense parties, and guided fictional practice. [[Read the 1.4.0 release scope|Release-1.4.0]] or check the [published release assets](https://github.com/phpledger/phpledger/releases/tag/v1.4.0) before installing.
+**1.4.1 is the latest published release.** It standardizes calendar date entry, validates employee birth dates and invoice/bill account choices, and fixes setup completion, navigation and phone layouts. [[Read the 1.4.1 release scope|Release-1.4.1]] or check the [published release assets](https://github.com/phpledger/phpledger/releases/tag/v1.4.1) before installing.
 
 ## Choose your starting point
 

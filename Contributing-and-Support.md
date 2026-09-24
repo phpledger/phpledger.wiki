@@ -1,6 +1,6 @@
 # Help PHP Ledger grow
 
-The latest published application is 1.4.0. For a report about cash warnings, linked parties or a sample guide, include the version actually shown by your installation or demo, the action and expected result, and fictional or redacted example data. See [[1.4.0 release scope|Release-1.4.0]] and the [published assets](https://github.com/phpledger/phpledger/releases/tag/v1.4.0) for the exact release.
+The latest published application is 1.4.1. For a report about cash warnings, linked parties or a sample guide, include the version actually shown by your installation or demo, the action and expected result, and fictional or redacted example data. See [[1.4.1 release scope|Release-1.4.1]] and the [published assets](https://github.com/phpledger/phpledger/releases/tag/v1.4.1) for the exact release.
 
 The most valuable early contributions connect a real business task to a clear, testable outcome. PHP Ledger needs owner/bookkeeper feedback, accounting review, interface testing, installation experience and focused technical work.
 

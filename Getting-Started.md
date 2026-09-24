@@ -1,6 +1,6 @@
-## Current published package: 1.4.0
+## Current published package: 1.4.1
 
-**1.4.0** is the current package; see the [[1.4.0 release notes|Release-1.4.0]] and [release assets](https://github.com/phpledger/phpledger/releases/tag/v1.4.0). It adds linked receipt and expense parties, guided practice and an administrator-selectable cash and bank shortfall policy to the 1.3.0 accounting and installer workflows. Use the version shown on the demo landing page to identify the currently deployed demo.
+**1.4.1** is the current package; see the [[1.4.1 release notes|Release-1.4.1]] and [release assets](https://github.com/phpledger/phpledger/releases/tag/v1.4.1). It adds consistent calendar date entry and focused workflow corrections to the existing accounting and installer workflows. There are no new database migrations. Use the version shown on the demo landing page to identify the currently deployed demo.
 
 Automated test suites, fault-injection update/recovery tests, exact-artifact install/upgrade/recovery checks and developer-operated browser checks back this release. Independent accounting review, independent security review, supervised pilots with a real month-end close, unfamiliar-operator installation observation and restricted shared-host recovery certification have **not** happened; these continue as post-release commitments. See [[Release 1.0.0|Release-1.0.0]], [INSTALL.md](https://github.com/phpledger/phpledger/blob/master/resources/release/INSTALL.md), [UPGRADE.md](https://github.com/phpledger/phpledger/blob/master/resources/release/UPGRADE.md) and [RELEASE-SIGNING.md](https://github.com/phpledger/phpledger/blob/master/docs/RELEASE-SIGNING.md).
 
@@ -8,7 +8,7 @@ Automated test suites, fault-injection update/recovery tests, exact-artifact ins
 
 Start at [the PHP Ledger website](https://phpledger.com/) or [open the demonstration](https://phpledger.com/demo/).
 
-**[Download the current published package](https://github.com/phpledger/phpledger/releases/latest).** Choose the application ZIP and its SHA-256 file; GitHub source archives do not include production dependencies. Follow the INSTALL and UPGRADE instructions for that exact version. These instructions describe the 1.3 workflow; the published release receipt identifies completed gates.
+**[Download the current published package](https://github.com/phpledger/phpledger/releases/latest).** Choose the application ZIP and its SHA-256 file; GitHub source archives do not include production dependencies. Follow the INSTALL and UPGRADE instructions for that exact version. The release receipt identifies completed gates.
 
 Modern source is in `www/phpledger`; historical code remains only in Git history. Developers can use the [development guide](https://github.com/phpledger/phpledger/blob/master/docs/DEVELOPMENT.md). New project-owned code and documentation are [AGPL-3.0-or-later licensed](https://github.com/phpledger/phpledger/blob/master/LICENSE); [licence scope](https://github.com/phpledger/phpledger/blob/master/LICENSE-SCOPE.md) preserves separate historical, dependency and asset terms.
 
